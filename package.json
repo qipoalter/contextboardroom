@@ -1,0 +1,15 @@
+{
+  "name": "contextboardroom",
+  "version": "2.0.0",
+  "description": "One memory. Every agent. One decision. More efficient. Six agents work one task in parallel lanes from one shared Meko memory; you decide.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Qipo Alter",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
