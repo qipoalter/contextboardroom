@@ -1,0 +1,6 @@
+Make mobile checkout faster (coding task)
+Create the export button on the reports page.
+Write the CSV writer module and handle empty rows.
+Complete the unit tests for the export module.
+Visit the staging dashboard and check the download.
+Post the pull request summary for review.
